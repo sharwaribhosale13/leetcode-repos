@@ -5,20 +5,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0112-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0112-path-sum) |
 | [0133-clone-graph](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0133-clone-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0112-path-sum) |
 | [0133-clone-graph](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0133-clone-graph) |
 ## Binary Tree
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/sharwaribhosale13/leetcode-repos/tree/master/0112-path-sum) |
 ## Array
 |  |
 | ------- |
